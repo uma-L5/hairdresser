@@ -1,6 +1,8 @@
 # Hairdresser
 
 
+https://uma-l5.github.io/hairdresser/
+
 This is the documentation for Hairdersser website. This site has been built using HTML and CSS for the Milestone 1 project for Code Institue's Web Development Diploma Course.
 
 ***
@@ -457,9 +459,9 @@ Steps for Deployment
 6. GitHub automatically builds and deploys the website.
 7. Once deployment is complete, a live URL is generated and made available through GitHub Pages.
 
-Live Site: []
+Live Site: [https://uma-l5.github.io/hairdresser/]
 
-GitHub Repository: []
+GitHub Repository: [https://github.com/uma-L5/hairdresser.git]
 
 Post-Deployment Testing
 
